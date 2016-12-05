@@ -5,3 +5,11 @@ CerTRT is a Moodle plugin, based on Mark Nelson's [Certificate](https://moodle.o
 ## Installation ##
 
 To install the plugin, download or clone the repository and zip it. In Moodle 3.0+, you can then install the plugin in  _Administration Module > Plugins > Add a Plugin_
+
+## Settings ##
+
+When adding a certificate to your course, you can customize its contents in the setting tab:
+* **General** - Edit certificate name and description here.
+* **Issue options** - Set e-mail options and how the certificate will be sent and stored.
+* **Text options** - Here you can edit most of the text that will appear on the certificate. This is also where you can customize the certificate back-page.
+* **Design options** - Here you can edit the look of the certificate: borders, signatures, portrait/landescape orientation and other options
