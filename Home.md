@@ -23,3 +23,5 @@ When adding a certificate to your course, you can customize its contents in the 
 
 You can customize the backpage in the **Text options** tab, in settings of each individual certificate. It will open a simple rich text box where you can enter the details of your certificate:
 ![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certrt_back.png)
+
+Also under the **Text options** tab, you can choose to print the subjects of the course, their teachers and workload.
