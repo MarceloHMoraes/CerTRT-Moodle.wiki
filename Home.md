@@ -18,3 +18,8 @@ When adding a certificate to your course, you can customize its contents in the 
 * **Issue options** - Set e-mail options and how the certificate will be sent and stored.
 * **Text options** - Here you can edit most of the text that will appear on the certificate. This is also where you can customize the certificate back-page.
 * **Design options** - Here you can edit the look of the certificate: borders, signatures, portrait/landescape orientation and other options
+
+## Customizing the backpage ##
+
+You can customize the backpage in the **Text options** tab, in settings of each individual certificate. It will open a simple rich text box where you can enter the details of your certificate:
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certrt_back.png)
